@@ -1,10 +1,10 @@
 # Adanos ExperienceBar 0.1.3
 
-**[Pobierz Core i wtyczki (ZIP)](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#polski)** · **[Download Core and plugins (ZIP)](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#english)**
-
 [Polski](#polski) · [English](#english)
 
 ## Polski
+
+[**← Wróć do centrum pobierania**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#polski)
 
 W **F6** kliknij **Auto**, **PL** lub **EN** w nagłówku dowolnej zakładki. Core 0.1.21 od razu zmieni język wtyczek i zapisze wybór w `AdanosCore.ini`. Tryb Auto korzysta z języka tekstów gry.
 
@@ -37,7 +37,11 @@ W `AdanosPlugins.log` szukaj wpisu `ExperienceBar | OK API 1`. Informuje on o za
 
 Wymagany MSVC 2022 x64, Windows SDK i SDK z Core 0.1.21. Uruchom `.\build.ps1` albo `.\release.ps1` w PowerShell. Domyślna ścieżka SDK to `..\Adanos-Core\sdk`. Można ją zmienić przez `-Sdk` ze ścieżką bezwzględną. Testy sprawdzają progi, ustawienia, rozdzielczości i kolory w buforze GDI+. Podgląd przykładowego stanu powstaje w `build/ExperienceBar.png`.
 
+[**← Wróć do centrum pobierania**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#polski)
+
 ## English
+
+[**← Back to the download center**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#english)
 
 Close the game. Install [Adanos Core 0.1.23](https://github.com/Bezimienny111/Adanos-Core) with compatible ReShade on Adanos 1.3.1 (1e5bb572), Windows x64. Keep any existing ReShade files. Place `AdanosPlugins/ExperienceBar.dll` in the folder containing `adanos.exe` and start the game normally. F6 saves changes to `ExperienceBar.ini` beside the executable.
 
@@ -48,6 +52,8 @@ Open **F6 → XP** to show or hide the experience bar, hero level, learning poin
 Adjust **Bar length** from 25% to 200% in steps of 5%. Changing X or Y enables custom positioning. **Reset position** puts the bar above the hotbar and keeps its length. The display hides while paused and in the map and settings panels.
 
 To disable the plugin, close the game and append `.off` to the DLL name. For a source build, place the Adanos-Core repository beside this project and run `.\build.ps1` with Visual Studio 2022 x64 C++ tools and the Windows SDK installed.
+
+[**← Back to the download center**](https://github.com/Bezimienny111/Adanos-Core/blob/main/DOWNLOADS.md#english)
 
 ## Licencja / License
 
