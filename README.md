@@ -48,3 +48,9 @@ Open **F6 → XP** to show or hide the experience bar, hero level, learning poin
 Adjust **Bar length** from 25% to 200% in steps of 5%. Changing X or Y enables custom positioning. **Reset position** puts the bar above the hotbar and keeps its length. The display hides while paused and in the map and settings panels.
 
 To disable the plugin, close the game and append `.off` to the DLL name. For a source build, place the Adanos-Core repository beside this project and run `.\build.ps1` with Visual Studio 2022 x64 C++ tools and the Windows SDK installed.
+
+## Licencja / License
+
+Własny kod projektu udostępniamy na [Mozilla Public License 2.0](https://github.com/Bezimienny111/Adanos-ExperienceBar/blob/main/LICENSE). [Kod źródłowy](https://github.com/Bezimienny111/Adanos-ExperienceBar) jest dostępny na GitHubie. Wybierz tag zgodny z numerem wydania.
+
+Original project code is licensed under the [Mozilla Public License 2.0](https://github.com/Bezimienny111/Adanos-ExperienceBar/blob/main/LICENSE). Get the [source code](https://github.com/Bezimienny111/Adanos-ExperienceBar) from the tag matching your release.
