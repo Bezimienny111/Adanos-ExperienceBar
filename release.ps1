@@ -1,0 +1,10 @@
+param([string]$Sdk="$PSScriptRoot\..\Adanos-Core\sdk",[string]$OutDir="$PSScriptRoot\dist",
+      [ValidatePattern('^[0-9]+\.[0-9]+\.[0-9]+$')][string]$Version='0.1.3')
+$ErrorActionPreference='Stop'
+& "$PSScriptRoot\build.ps1" -Sdk $Sdk
+. "$Sdk\Pack.ps1"
+New-AdanosArchive $OutDir "Adanos-ExperienceBar-$Version" @{
+    'AdanosPlugins/ExperienceBar.dll'="$PSScriptRoot\build\ExperienceBar.dll"
+    'ExperienceBar.ini.example'="$PSScriptRoot\ExperienceBar.ini"
+    'AdanosDocs/ExperienceBar.md'="$PSScriptRoot\README.md"
+}
